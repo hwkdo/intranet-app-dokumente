@@ -88,6 +88,7 @@ class IntranetAppDokumente implements IntranetAppInterface, ProvidesBackgroundAc
                 description: 'Ein Dokument erfordert Ihre Kenntnisnahme per Passwortbestätigung.',
                 mandatory: true,
                 defaultChannels: ['inbox', 'mail'],
+                requiredChannels: ['mail'],
             ),
             new NotificationTypeDefinition(
                 key: 'dokumente.review_required',
@@ -96,6 +97,7 @@ class IntranetAppDokumente implements IntranetAppInterface, ProvidesBackgroundAc
                 appName: self::app_name(),
                 description: 'Ein Dokument muss geprüft werden (verlängern, aktualisieren oder löschen).',
                 mandatory: true,
+                requiredChannels: ['mail'],
             ),
         ];
     }
